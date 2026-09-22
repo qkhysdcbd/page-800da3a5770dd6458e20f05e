@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "d2fe8295418fb284872cf69f",
+  "owner": "qkhysdcbd",
+  "repo": "page-800da3a5770dd6458e20f05e",
+  "title": "逸",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "800da3a5770dd6458e20f05e",
+      "a": "逸",
+      "b": "2027官方最新地址导航",
+      "entity": "逸",
+      "brand": "逸",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "60bb5e31ea049fd91d12395fc545114d5b5bcd28da3a068db0fcf5a46cce3077",
+      "content": {
+        "primary_entity": "逸",
+        "keyword1": "逸",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选客户端，桌面端与移动端均可完成订阅导入。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐和设备客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "按需选套餐，轻松配置",
+          "AI_DESCRIPTION": "，逸面向有跨区网络访问需求的用户，提供按月份或按年计费的订阅方案，覆盖桌面与移动设备。基础版每月 100GB 流量、支持 3 台设备，旗舰版每月 300GB、支持 5 台设备并带 IPLC 专线游戏加速，团队版每月 1000GB、支持 20 台设备。选择套餐后可依据设备系统挑选对应客户端，按文档导入订阅地址完成配置。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备；旗舰版每月 300GB、5 台设备并带 IPLC 专线；团队版每月 1000GB、20 台设备。按设备数和流量需求选即可。",
+          "AI_FAQ_ANSWER_2": "基础版和旗舰版适合个人或少设备用户；团队版面向多设备场景，支持 20 台设备同时在线并含企业定制路由选项。",
+          "AI_FAQ_ANSWER_3": "在对应客户端的订阅管理界面粘贴订阅地址或导入订阅文件，保存后更新节点列表即可。不同客户端步骤略有差异，可参照其文档操作。",
+          "AI_FAQ_ANSWER_4": "按年付比按月付更划算：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，分别折算每月约 ¥12.5、¥29、¥70.8。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化和 7x24 优先工单支持；团队版提供 VIP 专属高带宽节点与专属客户经理服务，可按使用场景区分。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三个套餐的流量和设备数有什么区别？",
+          "AI_FAQ_QUESTION_2": "个人用户和团队用户怎么选套餐？",
+          "AI_FAQ_QUESTION_3": "订阅地址如何在客户端里导入？",
+          "AI_FAQ_QUESTION_4": "按月付和按年付哪个更划算？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版多的权益用在哪里？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量到订阅周期，三个角度判断哪一档更适合日常使用。",
+          "AI_FEATURES_TITLE": "选套餐前先看这三点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月实际用量挑档位，避免流量闲置或不够用。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台设备同时在线，按手机、电脑、平板数量对应选择。",
+          "AI_FEATURE_TEXT_3": "三档均支持按年付，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用折算每月更低。",
+          "AI_FEATURE_TITLE_1": "按流量档位选",
+          "AI_FEATURE_TITLE_2": "按设备数量选",
+          "AI_FEATURE_TITLE_3": "按周期付费选",
+          "AI_GUIDE_INTRO": "先确定套餐与设备，再按客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "三步完成使用准备",
+          "AI_HERO_INTRO": "逸提供按月或按年订阅的跨区网络加速方案，基础版、旗舰版、团队版覆盖不同流量与设备数需求，桌面与移动设备均可按客户端文档导入订阅后使用。",
+          "AI_HERO_SUBTITLE": "按套餐与设备轻松配置",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "支持多设备同时在线",
+          "AI_HIGHLIGHT_3": "可按年付降低月均成本",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别为 ¥150、¥350、¥850。对比流量、设备数和专线权益后选择即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量、同时在线设备数和是否需要专线加速，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认常用设备的操作系统与客户端支持情况，查看对应客户端的订阅导入要求。",
+          "AI_STEP_TEXT_3": "在客户端中导入订阅地址或订阅文件，更新节点列表后即可按所选套餐使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看设备适配",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "逸 · 跨区网络加速"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hzdhd.cn",
+    "host": "hzdhd.cn"
+  },
+  "file_hashes": {
+    "index.html": "fb68435f1ad93aa3780a3408e8f82c08776a896cb9528d1433d88ca00afb30c9",
+    "sitemap.xml": "41ad99471278893b58a35fd0c2e7db2185e044ee694cf44058f3cc01ed450858",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "30c689e671662d800513238c70feae24d70f59598c3ebcf7930f498482ebde9e",
+    "robots.txt": "15843060d43449e4214c8f5d3dfea0013615c66b1e9b7af708d4a076c95ea60f",
+    "0f6e8b4dc41b7ed3f6f91edd1dd51806.txt": "a72ff671ec5847c63f55074318363ad6bc2f6cfe139a04d2ccd57259cfa97ed2"
+  },
+  "revision": "fd68e447e849f03853b46a888bb4d2805ed482dbe8b0d19ec971f5606e4844d3"
+}
